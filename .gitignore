@@ -1,0 +1,4 @@
+# Ignore only train, test, and valid folders
+train/
+test/
+valid/
