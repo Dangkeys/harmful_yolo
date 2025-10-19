@@ -49,7 +49,7 @@ kfold_data = kfold_train(
     nc=NC, 
     names=NAMES,
     n_splits=n_splits,
-    epochs=10,
+    epochs=100,
     batch=16
 )
 
